@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Demo App",
+    "bundle_id": "com.example.demo",
+    "source": "App",
+    "uninstall_name": "Demo App",
+    "path": "/Applications/Demo App.app",
+    "size": "128.5MB"
+  },
+  {
+    "name": "Another App",
+    "bundle_id": "com.example.another",
+    "source": "Homebrew",
+    "uninstall_name": "Another App",
+    "path": "/Applications/Another App.app",
+    "size": "24.1MB"
+  }
+]

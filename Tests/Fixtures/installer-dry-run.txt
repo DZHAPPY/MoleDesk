@@ -1,0 +1,11 @@
+○ DRY RUN MODE, No installer files will be removed
+
+  ExampleBrowser.dmg                           262.1MB | Downloads 
+  ExampleChat.dmg                               603.8MB | Downloads 
+  ExampleNetworkTool.dmg               52.3MB | Downloads 
+  ExampleUtility.dmg                                   29.4MB | Downloads 
+  ExampleMonitor.dmg           134.4MB | Downloads 
+  ExampleLibrary.dmg       81.3MB | Downloads 
+  ExampleRecorder.dmg         209.6MB | Downloads 
+  ExampleMonitor.dmg           134.5MB | Homebrew  
+

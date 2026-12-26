@@ -1,0 +1,7 @@
+○ DRY RUN MODE, No apps will be changed
+
+  Demo App              120.5MB
+  Another App            40.2MB
+  Last App                1.3MB
+
+3 apps, 162.0MB of Intel code

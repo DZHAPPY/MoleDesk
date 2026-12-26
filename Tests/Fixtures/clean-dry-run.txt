@@ -1,0 +1,73 @@
+
+Clean Your Mac
+
+Dry Run Mode, Preview only, no deletions
+
+◎ System caches need sudo, run sudo -v && mo clean --dry-run for full preview
+
+⚙ Apple Silicon | Free space: 83.39GB
+⚙ Whitelist: 29 core patterns active
+
+➤ User essentials
+  ○ User app cache · 12 items, 861.4MB dry
+  ○ User app logs · 16 items, 373KB dry
+  ◎ Trash · skipped, grant Full Disk Access to your terminal
+
+➤ App caches
+  ○ Maps geo tile cache · 7 items, 52.6MB dry
+
+➤ Browsers
+  ○ ExampleUpdater CRX cache · 4KB dry
+  ○ ExampleUpdater old files · 2 items, 2.2MB dry
+
+➤ Cloud & Office
+  ✓ Nothing to clean
+
+➤ Developer tools
+  ○ npm cache · would clean
+  ○ pnpm cache · would clean
+  ○ uv cache · would clean
+  ○ Oh My Zsh cache · 3 items, 12KB dry
+  ○ ExampleLogger crash reports · 3 items, 12KB dry
+  ○ ExampleApp cache · 20 items, 12.5MB dry
+  ◎ Simulator caches · skipped (process state unknown)
+  ○ ExampleEditor cache · 25 items, 471.7MB dry
+  ○ Homebrew cache · 151.0MB dry
+
+➤ Apps & utilities
+  ○ Zsh completion cache · 2 items, 172KB dry
+  ○ ExampleInput dict update cache · 750KB dry
+
+➤ Virtualization
+  ✓ Nothing to clean
+
+➤ Application Support
+  ○ Application Support logs/caches · 117.6MB dry
+
+➤ App leftovers
+  ✓ Nothing to clean
+
+➤ Apple Silicon updates
+  ✓ Nothing to clean
+
+➤ Device backups & firmware
+  ✓ Nothing to clean
+
+➤ Time Machine
+  ✓ Nothing to clean
+
+➤ Large files
+  ⊙ Gradle caches · 3.80GB · ~/.gradle/caches
+  Kept for you to review · mo analyze <path>
+
+➤ Project artifacts
+  ✓ Nothing to clean
+
+
+======================================================================
+Dry run complete - no changes made
+Potential space: 1.51GB · 107 items
+Cleanup preview file could not be written safely
+Skipped in this preview · ExampleBrowser, ExampleAssistant
+======================================================================
+

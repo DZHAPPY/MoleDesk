@@ -1,0 +1,43 @@
+{
+  "scan_status": "complete",
+  "path": "/Users/demo/Downloads",
+  "overview": false,
+  "entries": [
+    {
+      "scan_status": "complete",
+      "name": "Archive.zip",
+      "path": "/Users/demo/Downloads/Archive.zip",
+      "size": 1250000000,
+      "is_dir": false,
+      "cleanable": false
+    },
+    {
+      "scan_status": "complete",
+      "name": "Projects",
+      "path": "/Users/demo/Downloads/Projects",
+      "size": 900000000,
+      "is_dir": true,
+      "cleanable": true
+    },
+    {
+      "scan_status": "partial",
+      "name": "Cloud",
+      "path": "/Users/demo/Downloads/Cloud",
+      "size": 240000000,
+      "is_dir": true,
+      "cleanable": false
+    }
+  ],
+  "large_files": [
+    {
+      "scan_status": "complete",
+      "name": "Archive.zip",
+      "path": "/Users/demo/Downloads/Archive.zip",
+      "size": 1250000000,
+      "is_dir": false
+    }
+  ],
+  "total_size": 2390000000,
+  "total_files": 1234,
+  "duration_ms": 2280
+}

@@ -1,0 +1,13 @@
+○ DRY RUN MODE, No app files or settings will be modified
+
+Matched 1 app(s):
+1. Demo App            128.5MB  |  Last: 1mo ago
+
+Files to be removed:
+  Demo App.app                          /Applications/Demo App.app
+  Demo App preferences                  ~/Library/Preferences/com.example.demo.plist
+
+Personal data kept:
+  ~/Library/Application Support/Demo App
+
+This is a preview only. Nothing was moved or deleted.
